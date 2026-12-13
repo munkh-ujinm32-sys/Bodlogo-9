@@ -1,0 +1,41 @@
+<a href="html_bod1.html"></a>
+<a href="html_bod2.html"></a>
+<html>
+    <head>
+ <style>
+    a{
+        text-decoration: none;
+    }
+        body{
+            background-color:lavender;
+            margin: 0;
+            padding: 40px 20px; 
+        }
+    </style>
+    </head>
+    <body>
+        Гараас k бүхэл тоо өгөгдсөн бол 2-ийн цифрүүдийн нийлбэрийг ол.
+        <ul>
+        <li><a href="bod1.html">bod1</a></li>
+        <li><a href="bod2.html">bod2</a></li>
+        </ul>
+        <input type="number" id="too"/>
+        <button onclick="m()">Check</button>
+        <p id="demo"></p>
+        <script>
+            function m(){
+            var a,b,count=0;
+            a=document.getElementById("too").value;
+            a=parseInt(a);
+            while(a>0){
+                b=a%10;
+                if(b==2){
+                    count+=2;
+                }
+                a=Math.floor(a/10);
+            }
+            document.getElementById("demo").innerHTML="2iin tsifruudiin niilberuud: "+count;
+            }
+        </script>
+    </body>
+</html>

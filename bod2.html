@@ -1,0 +1,36 @@
+<a href="html_bod1.html"></a>
+<a href="html_bod3.html"></a>
+<html>
+    <head>
+ <style>
+    a{
+        text-decoration: none;
+    }
+        body{
+            background-color:lightblue;
+            margin: 0;
+            padding: 40px 20px; 
+        }
+    </style>
+    </head>
+    <body>
+        <h1>Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол.</h1>
+        <ul>
+        <li><a href="bod1.html">bod1</a></li>
+        <li><a href="bod3.html">bod3</a></li>
+        </ul>
+        <input type="number" id="too"/>
+        <button onclick="m()">Check</button>
+        <p id="demo"></p>
+        <script>
+            function m(){
+                var b,i=1,count=0;
+                b=document.getElementById("too").value;
+                for(i=1; i<=b; i++){
+                    count+=i;
+                }
+                document.getElementById("demo").innerHTML="niilber: "+count;
+            }
+        </script>
+    </body>
+</html>

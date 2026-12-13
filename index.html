@@ -1,0 +1,39 @@
+<a href="html_bod2.html"></a>
+<a href="html_bod3.html"></a>
+<html>
+    <head>
+ <style>
+    a{
+        text-decoration: none;
+    }
+        body{
+            background-color:lightpink;
+            margin: 0;
+            padding: 40px 20px; 
+        }
+    </style>
+    </head>
+    <body>
+        <h1>Гараас өгөгдсөн бүхэл тоо 9-тай тэнцүү эсэхийг ол.</h1>
+        <ul>
+        <li><a href="bod2.html">bod2</a></li>
+        <li><a href="bod3.html">bod3</a></li>
+        </ul>
+        <input type="number" id="too"/>
+        <button onclick="m()">Check</button>
+        <p id="demo"></p>
+        <script>
+            function m(){
+                var a;
+                a=document.getElementById("too").value;
+                a=parseInt(a);
+                if(a==9){
+                    document.getElementById("demo").innerHTML="tentsuu";
+                }
+                else{
+                    document.getElementById("demo").innerHTML="tentsuu bish";
+                }
+            }
+        </script>
+    </body>
+</html>
